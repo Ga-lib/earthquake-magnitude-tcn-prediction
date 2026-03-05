@@ -1,2 +1,11 @@
 # earthquake-magnitude-tcn-prediction
 A deep learning system for predicting earthquake magnitudes (Richter scale) using Temporal Convolutional Networks (TCN). This project processes historical seismic time-series data to forecast event intensity. Built with TensorFlow/Keras.
+
+
+Advanced Model Architecture: Uses a Temporal Convolutional Network (TCN) with residual connections (Add layers), which is superior to standard RNNs for long-term dependencies in seismic data.
+
+Complex Feature Engineering: Implements a comprehensive preprocessing pipeline using ColumnTransformer to handle both numerical scaling (latitude, depth, distance) and categorical encoding (country, area).
+
+Time-Series Sequencing: Utilizes a 20-step lookback window to create sequential training data, allowing the model to "remember" the pattern of previous seismic events before predicting the next one.
+
+State-of-the-Art Tools: Built using TensorFlow 2.x, Scikit-Learn, and Pandas, optimized for GPU acceleration on Google Colab.
