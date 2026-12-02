@@ -11,3 +11,11 @@ Complex Feature Engineering: Implements a comprehensive preprocessing pipeline u
 Time-Series Sequencing: Utilizes a 20-step lookback window to create sequential training data, allowing the model to "remember" the pattern of previous seismic events before predicting the next one.
 
 State-of-the-Art Tools: Built using TensorFlow 2.x, Scikit-Learn, and Pandas, optimized for GPU acceleration on Google Colab.
+
+## 📊 Results (from the notebook)
+
+| Model | MAE | RMSE |
+|---|---|---|
+| Temporal Convolutional Network (dilated causal Conv1D) | **0.8502** | **0.9412** |
+
+Errors are in Richter magnitude units on the test set.
