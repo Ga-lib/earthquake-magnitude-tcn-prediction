@@ -19,3 +19,16 @@ State-of-the-Art Tools: Built using TensorFlow 2.x, Scikit-Learn, and Pandas, op
 | Temporal Convolutional Network (dilated causal Conv1D) | **0.8502** | **0.9412** |
 
 Errors are in Richter magnitude units on the test set.
+
+
+## ▶️ Run it yourself
+
+```bash
+git clone https://github.com/Ga-lib/earthquake-magnitude-tcn-prediction.git
+cd earthquake-magnitude-tcn-prediction
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scriptsctivate
+pip install -r requirements.txt
+jupyter notebook earthquake-magnitude-tcn-prediction.ipynb
+```
+
+The notebook was written in Google Colab: cells that mount Google Drive (`from google.colab import drive`) can be skipped locally, and the dataset path in the loading cell should point to your local copy.
